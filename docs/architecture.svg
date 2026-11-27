@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="700" viewBox="0 0 1200 700" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif">
+<rect width="1200" height="700" fill="#1a1512"/><rect width="1200" height="86" fill="#2d241e"/>
+<text x="40" y="42" font-size="30" font-weight="700" fill="#c68e4b">PySpark CI/CD Pipeline</text>
+<text x="40" y="70" font-size="16" fill="#e5d3b3">DataOps: automated tests and packaging for a PySpark cleaning job (GitHub Actions)</text>
+<defs><marker id="a" markerWidth="10" markerHeight="10" refX="8" refY="5" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#c68e4b"/></marker></defs>
+<text x="40" y="120" font-size="14" font-weight="700" fill="#c68e4b" letter-spacing="1.5">TRIGGER</text>
+<rect x="40.0" y="134" width="542.0" height="110" rx="14" fill="#2d241e" stroke="#c68e4b" stroke-width="1.5"/>
+<text x="311.0" y="176" font-size="19" font-weight="700" text-anchor="middle" fill="#f8f5f0">Push / Pull Request</text>
+<text x="311.0" y="202" font-size="14" text-anchor="middle" fill="#a89a8e">branches: main, develop</text>
+<line x1="586.0" y1="189" x2="614.0" y2="189" stroke="#c68e4b" stroke-width="2.5" marker-end="url(#a)"/>
+<rect x="618.0" y="134" width="542.0" height="110" rx="14" fill="#2d241e" stroke="#c68e4b" stroke-width="1.5"/>
+<text x="889.0" y="176" font-size="19" font-weight="700" text-anchor="middle" fill="#f8f5f0">GitHub Actions</text>
+<text x="889.0" y="202" font-size="14" text-anchor="middle" fill="#a89a8e">ubuntu-latest runner</text>
+<text x="40" y="300" font-size="14" font-weight="700" fill="#c68e4b" letter-spacing="1.5">ENVIRONMENT</text>
+<rect x="40.0" y="314" width="253.0" height="110" rx="14" fill="#2d241e" stroke="#c68e4b" stroke-width="1.5"/>
+<text x="166.5" y="356" font-size="19" font-weight="700" text-anchor="middle" fill="#f8f5f0">Checkout</text>
+<text x="166.5" y="382" font-size="14" text-anchor="middle" fill="#a89a8e">actions/checkout@v4</text>
+<line x1="297.0" y1="369" x2="325.0" y2="369" stroke="#c68e4b" stroke-width="2.5" marker-end="url(#a)"/>
+<rect x="329.0" y="314" width="253.0" height="110" rx="14" fill="#2d241e" stroke="#c68e4b" stroke-width="1.5"/>
+<text x="455.5" y="356" font-size="19" font-weight="700" text-anchor="middle" fill="#f8f5f0">Python 3.9</text>
+<text x="455.5" y="382" font-size="14" text-anchor="middle" fill="#a89a8e">actions/setup-python@v5</text>
+<line x1="586.0" y1="369" x2="614.0" y2="369" stroke="#c68e4b" stroke-width="2.5" marker-end="url(#a)"/>
+<rect x="618.0" y="314" width="253.0" height="110" rx="14" fill="#2d241e" stroke="#c68e4b" stroke-width="1.5"/>
+<text x="744.5" y="356" font-size="19" font-weight="700" text-anchor="middle" fill="#f8f5f0">Java 11 (Temurin)</text>
+<text x="744.5" y="382" font-size="14" text-anchor="middle" fill="#a89a8e">actions/setup-java@v4</text>
+<line x1="875.0" y1="369" x2="903.0" y2="369" stroke="#c68e4b" stroke-width="2.5" marker-end="url(#a)"/>
+<rect x="907.0" y="314" width="253.0" height="110" rx="14" fill="#2d241e" stroke="#c68e4b" stroke-width="1.5"/>
+<text x="1033.5" y="356" font-size="19" font-weight="700" text-anchor="middle" fill="#f8f5f0">Install</text>
+<text x="1033.5" y="382" font-size="14" text-anchor="middle" fill="#a89a8e">pip install -r requirements.txt</text>
+<text x="1033.5" y="402" font-size="14" text-anchor="middle" fill="#a89a8e">pyspark 3.5.6, pytest 8.4.2</text>
+<text x="40" y="480" font-size="14" font-weight="700" fill="#c68e4b" letter-spacing="1.5">TEST AND PACKAGE</text>
+<rect x="40.0" y="494" width="349.3333333333333" height="110" rx="14" fill="#c68e4b" stroke="#c68e4b" stroke-width="1.5"/>
+<text x="214.66666666666666" y="536" font-size="19" font-weight="700" text-anchor="middle" fill="#1a1512">pytest</text>
+<text x="214.66666666666666" y="562" font-size="14" text-anchor="middle" fill="#2d241e">test_pyspark_job.py</text>
+<text x="214.66666666666666" y="582" font-size="14" text-anchor="middle" fill="#2d241e">local[2] Spark session</text>
+<line x1="393.3333333333333" y1="549" x2="421.3333333333333" y2="549" stroke="#c68e4b" stroke-width="2.5" marker-end="url(#a)"/>
+<rect x="425.3333333333333" y="494" width="349.3333333333333" height="110" rx="14" fill="#2d241e" stroke="#c68e4b" stroke-width="1.5"/>
+<text x="600.0" y="536" font-size="19" font-weight="700" text-anchor="middle" fill="#f8f5f0">Package</text>
+<text x="600.0" y="562" font-size="14" text-anchor="middle" fill="#a89a8e">zip pyspark_job.py</text>
+<text x="600.0" y="582" font-size="14" text-anchor="middle" fill="#a89a8e">job_archive.zip</text>
+<line x1="778.6666666666666" y1="549" x2="806.6666666666666" y2="549" stroke="#c68e4b" stroke-width="2.5" marker-end="url(#a)"/>
+<rect x="810.6666666666666" y="494" width="349.3333333333333" height="110" rx="14" fill="#2d241e" stroke="#c68e4b" stroke-width="1.5"/>
+<text x="985.3333333333333" y="536" font-size="19" font-weight="700" text-anchor="middle" fill="#f8f5f0">Upload artifact</text>
+<text x="985.3333333333333" y="562" font-size="14" text-anchor="middle" fill="#a89a8e">pyspark-job-archive</text>
+<text x="40" y="676" font-size="14" fill="#a89a8e">Job: clean_data() drops null/negative amounts and missing names, then adds amount_with_tax (x1.20).</text></svg>
