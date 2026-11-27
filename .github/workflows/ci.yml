@@ -10,7 +10,7 @@ on:
       - develop
 jobs:
   continuous-integration:
-    runs-on: ubuntu-latest
+    runs-on: ubuntu-24.04
 
     steps:
       - name: Checkout Source Code
